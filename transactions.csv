@@ -1,0 +1,13 @@
+transaction_id,customer_id,amount,country,status
+T1001,C001,45.99,US,Completed
+T1002,C002,1250.00,US,Completed
+T1003,C003,89.50,CA,Completed
+T1004,C002,2100.00,US,Completed
+T1005,C004,25.00,US,Completed
+T1005,C004,25.00,US,Completed
+T1006,C005,150.75,UK,Completed
+T1007,C006,0.00,US,Declined
+T1008,C007,320.50,US,Completed
+T1009,C008,75.00,CA,Completed
+T1010,C009,199.99,US,Completed
+T1011,C010,15.50,US,Completed

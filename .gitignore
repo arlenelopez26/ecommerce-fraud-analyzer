@@ -1,0 +1,30 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Visual Studio Code settings
+.vscode/
+
+# macOS system files
+.DS_Store
+
+# Generated transaction reports
+review_report.csv
+
+# Environment variables and sensitive information
+.env
+.env.local
+
+# Testing and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Log files
+*.log
